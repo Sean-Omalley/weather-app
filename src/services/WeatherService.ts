@@ -21,7 +21,7 @@ export interface WeatherData {
 }
 
 export const fetchWeather = async (city: string): Promise<WeatherData> => {
-  const url = `${BASE_URL}/weather?q=${city}&appid=${API_KEY}&units=metric`;
+  const url = `${BASE_URL}/weather?q=${city}&appid=${API_KEY}&units=imperial`;
   console.log('🔍 Fetching weather for:', city);
   console.log('🌐 API URL:', url.replace(API_KEY, 'API_KEY_HIDDEN'));
   
