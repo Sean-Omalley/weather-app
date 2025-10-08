@@ -101,7 +101,7 @@ function WeatherApp() {
                     className="w-24 h-24"
                   />
                   <span className="text-6xl font-bold text-white">
-                    {Math.round(weather.main.temp)}°C
+                    {Math.round(weather.main.temp)}°F
                   </span>
                 </div>
                 <p className="text-2xl text-white capitalize">
